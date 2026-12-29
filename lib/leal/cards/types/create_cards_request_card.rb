@@ -22,6 +22,8 @@ module Leal
 
         field :name, -> { String }, optional: false, nullable: false
 
+        field :pass_language, -> { Leal::Cards::Types::CreateCardsRequestCardPassLanguage }, optional: true, nullable: false
+
         field :qr_style, -> { Leal::Cards::Types::CreateCardsRequestCardQrStyle }, optional: true, nullable: false
 
         field :referee_stamps, -> { Integer }, optional: true, nullable: false

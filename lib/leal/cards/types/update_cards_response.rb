@@ -32,6 +32,8 @@ module Leal
 
         field :name, -> { String }, optional: false, nullable: false
 
+        field :pass_language, -> { String }, optional: false, nullable: false
+
         field :qr_style, -> { String }, optional: false, nullable: false
 
         field :referee_stamps, -> { Integer }, optional: false, nullable: false
