@@ -22,6 +22,8 @@ module Leal
 
         field :last_name, -> { String }, optional: false, nullable: false
 
+        field :locked, -> { Internal::Types::Boolean }, optional: false, nullable: false
+
         field :metadata, -> { Internal::Types::Hash[String, Object] }, optional: false, nullable: false
 
         field :phone, -> { String }, optional: false, nullable: false

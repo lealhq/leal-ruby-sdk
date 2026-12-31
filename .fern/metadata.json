@@ -2,9 +2,9 @@
   "cliVersion": "5.102.0",
   "generatorName": "fernapi/fern-ruby-sdk",
   "generatorVersion": "1.23.2",
-  "originGitCommit": "20d73905797c950fabd5234597cc29e011a1cf3d",
+  "originGitCommit": "8d7f1d129b0729ca6cec4e112131014841b02883",
   "originGitCommitIsDirty": false,
   "invokedBy": "ci",
   "ciProvider": "github",
-  "sdkVersion": "0.0.19"
+  "sdkVersion": "0.0.20"
 }
